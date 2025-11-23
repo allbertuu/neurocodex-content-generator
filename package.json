@@ -1,0 +1,22 @@
+{
+  "name": "knowledge-generator",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Gerador de base de conhecimento usando a Gemini API.",
+  "main": "generateKnowledge.js",
+  "scripts": {
+    "start": "node -r dotenv/config generateKnowledge.js"
+  },
+  "keywords": [
+    "knowledge-poll",
+    "generator",
+    "gemini",
+    "api"
+  ],
+  "author": "Alberto Santos",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  }
+}
+
